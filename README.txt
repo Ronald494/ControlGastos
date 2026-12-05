@@ -1,4 +1,4 @@
-#ControlGastos – Sistema de gestión y análisis de gastos
+# ControlGastos – Sistema de gestión y análisis de gastos
 
 Aplicación desarrollada con C#, SQL Server y Power BI que permite registrar, consultar, actualizar y eliminar gastos, además de analizar la información mediante un dashboard interactivo.
 
@@ -14,9 +14,9 @@ Power BI: visualización y análisis de los gastos.
 
 
 
-#FUNCIONALIDADES
+# FUNCIONALIDADES
 
--Registrar nuevos gastos.
+- Registrar nuevos gastos.
 
 Listar todos los gastos registrados.
 
